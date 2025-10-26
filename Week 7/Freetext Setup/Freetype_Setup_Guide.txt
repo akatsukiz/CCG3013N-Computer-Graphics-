@@ -1,0 +1,8 @@
+1) Extract Freetype setup.zip
+2) copy libfreetype.a into Dev-Cpp\MinGW32\lib
+3) create a new project
+4) in the project options-> parameters-> linker
+	add the following text
+		-lglui -lglut32 -lglu32 -lopengl32 -lfreetype
+5) copy the Atop-R99O3.ttf into the same folder of your project .dev file location
+6) you can create a main.cpp and use the sample code given

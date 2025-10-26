@@ -1,0 +1,18 @@
+Setup OpenGL toolkit in Dev-Cpp
+1.Setup a C++ compiler. Download Dev-Cpp 5.4.1 here.
+http://www.mediafire.com/download/jvca73gqgg0l783/Setup_DEVC%2B%2B+5.4.1.rar
+OpenGL only works on Dev-Cpp 5.4.1.
+
+2.Setup OpenGL toolkit. Download the toolkit here.
+http://chortle.ccsu.edu/Bloodshed/glutming.zip
+
+3.Copy glut32.dll and paste it to "C:\Windows\SysWOW64".
+
+4.Copy glut.h and paste it to "C:\Program Files(x86)\Dev-Cpp\MinGW32\include\GL".
+
+5.Copy libopengl32.a, libglu32.a, libglut32.a and paste it to "C:\Program Files(x86)\Dev-Cpp\MinGW32\lib".
+
+6.Link project file with the following files.
+libopengl32.a
+libglu32.a
+libglut32.a
